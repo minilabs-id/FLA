@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:12:33.133472Z",
+  "generated_at": "2026-12-01T15:08:01.960147Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -94,6 +94,15 @@
             "requests/day": 50
           },
           "intelligence_score": null
+        },
+        {
+          "id": "scaledown/toolcall:free",
+          "name": "scaledown/toolcall:free",
+          "limits": {
+            "requests/minute": 20,
+            "requests/day": 50
+          },
+          "intelligence_score": null
         }
       ]
     },
@@ -180,6 +189,11 @@
         {
           "id": "reflection/beam-free",
           "name": "reflection/beam-free",
+          "intelligence_score": null
+        },
+        {
+          "id": "scaledown/toolcall:free",
+          "name": "scaledown/toolcall:free",
           "intelligence_score": null
         },
         {

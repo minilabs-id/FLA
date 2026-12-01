@@ -104,6 +104,8 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - [recursive/flint-v1.0:free](https://openrouter.ai/recursive/flint-v1.0:free)
 
+- [scaledown/toolcall:free](https://openrouter.ai/scaledown/toolcall:free)
+
 
 
 ### [Google AI Studio](https://aistudio.google.com)
@@ -227,6 +229,8 @@ Ubah src/README_template.md atau skrip generator-nya.
 - recursive/flint-v1.0:free
 
 - reflection/beam-free
+
+- scaledown/toolcall:free
 
 - stealth/glyph-cluster
 
