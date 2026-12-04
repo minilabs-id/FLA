@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:51:09.627959Z",
+  "generated_at": "2026-12-04T00:30:05.326954Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -78,8 +78,17 @@
           "intelligence_score": null
         },
         {
-          "id": "recursive/flint-v1.0:free",
-          "name": "recursive/flint-v1.0:free",
+          "id": "particle-ai/particle-1:free",
+          "name": "particle-ai/particle-1:free",
+          "limits": {
+            "requests/minute": 20,
+            "requests/day": 50
+          },
+          "intelligence_score": null
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
+          "name": "recursive/flint-v1.1:free",
           "limits": {
             "requests/minute": 20,
             "requests/day": 50
@@ -89,6 +98,15 @@
         {
           "id": "scaledown/toolcall:free",
           "name": "scaledown/toolcall:free",
+          "limits": {
+            "requests/minute": 20,
+            "requests/day": 50
+          },
+          "intelligence_score": null
+        },
+        {
+          "id": "~recursive/flint-latest:free",
+          "name": "~recursive/flint-latest:free",
           "limits": {
             "requests/minute": 20,
             "requests/day": 50
@@ -168,8 +186,18 @@
           "intelligence_score": null
         },
         {
-          "id": "recursive/flint-v1.0:free",
-          "name": "recursive/flint-v1.0:free",
+          "id": "particle-ai/particle-1:free",
+          "name": "particle-ai/particle-1:free",
+          "intelligence_score": null
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
+          "name": "recursive/flint-v1.1:free",
+          "intelligence_score": null
+        },
+        {
+          "id": "reflection/beam-contributor",
+          "name": "reflection/beam-contributor",
           "intelligence_score": null
         },
         {
