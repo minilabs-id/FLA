@@ -236,6 +236,8 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - stealth/glyph-cluster
 
+- stealth/tinsel-alpha
+
 
 
 ### [OpenCode Zen](https://opencode.ai/docs/zen/)

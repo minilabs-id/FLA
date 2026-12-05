@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:30:05.326954Z",
+  "generated_at": "2026-12-05T06:52:11.773036Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -208,6 +208,11 @@
         {
           "id": "stealth/glyph-cluster",
           "name": "stealth/glyph-cluster",
+          "intelligence_score": null
+        },
+        {
+          "id": "stealth/tinsel-alpha",
+          "name": "stealth/tinsel-alpha",
           "intelligence_score": null
         }
       ]
