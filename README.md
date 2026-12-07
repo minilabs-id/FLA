@@ -92,8 +92,6 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - [NVIDIA Nemotron 3 Ultra 550B A55B](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free)
 
-- [baidu/ernie-5.5-flash-preview:free](https://openrouter.ai/baidu/ernie-5.5-flash-preview:free)
-
 - [liquid/lfm-3-1.7b:free](https://openrouter.ai/liquid/lfm-3-1.7b:free)
 
 - [nvidia/nemotron-3.5-lightning:free](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free)
@@ -217,8 +215,6 @@ Ubah src/README_template.md atau skrip generator-nya.
 - NVIDIA Nemotron 3 Ultra 550B A55B
 
 - OpenRouter Free Models (Router)
-
-- baidu/ernie-5.5-flash-preview:free
 
 - liquid/lfm-3-1.7b:free
 

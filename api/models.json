@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:40:12.342671Z",
+  "generated_at": "2026-12-07T07:10:26.436745Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -35,15 +35,6 @@
         {
           "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
           "name": "NVIDIA Nemotron 3 Ultra 550B A55B",
-          "limits": {
-            "requests/minute": 20,
-            "requests/day": 50
-          },
-          "intelligence_score": null
-        },
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "name": "baidu/ernie-5.5-flash-preview:free",
           "limits": {
             "requests/minute": 20,
             "requests/day": 50
@@ -163,11 +154,6 @@
         {
           "id": "openrouter/free",
           "name": "OpenRouter Free Models (Router)",
-          "intelligence_score": null
-        },
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "name": "baidu/ernie-5.5-flash-preview:free",
           "intelligence_score": null
         },
         {
