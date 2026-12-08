@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:10:26.436745Z",
+  "generated_at": "2026-12-08T10:24:36.126692Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -136,6 +136,11 @@
       "tier": "free",
       "website": "https://kilo.ai/dashboard",
       "models": [
+        {
+          "id": "google/gemma-4-31b-it:free",
+          "name": "Gemma 4 31B Instruct",
+          "intelligence_score": null
+        },
         {
           "id": "kilo-auto/free",
           "name": "Kilo Auto Free (Router)",
