@@ -94,6 +94,8 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - [liquid/lfm-3-1.7b:free](https://openrouter.ai/liquid/lfm-3-1.7b:free)
 
+- [meta/muse-ember-1.1:free](https://openrouter.ai/meta/muse-ember-1.1:free)
+
 - [nvidia/nemotron-3.5-lightning:free](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free)
 
 - [nvidia/nemotron-3.5-super-vl:free](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free)
@@ -220,6 +222,8 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - liquid/lfm-3-1.7b:free
 
+- meta/muse-ember-1.1:free
+
 - nvidia/nemotron-3.5-lightning:free
 
 - nvidia/nemotron-3.5-super-vl:free
@@ -233,8 +237,6 @@ Ubah src/README_template.md atau skrip generator-nya.
 - scaledown/toolcall:free
 
 - stealth/glyph-cluster
-
-- stealth/tinsel-alpha
 
 
 
