@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:30:12.094505Z",
+  "generated_at": "2026-12-10T13:48:50.295294Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -71,15 +71,6 @@
         {
           "id": "nvidia/nemotron-3.5-super-vl:free",
           "name": "nvidia/nemotron-3.5-super-vl:free",
-          "limits": {
-            "requests/minute": 20,
-            "requests/day": 50
-          },
-          "intelligence_score": null
-        },
-        {
-          "id": "particle-ai/particle-1:free",
-          "name": "particle-ai/particle-1:free",
           "limits": {
             "requests/minute": 20,
             "requests/day": 50
@@ -188,11 +179,6 @@
         {
           "id": "nvidia/nemotron-3.5-super-vl:free",
           "name": "nvidia/nemotron-3.5-super-vl:free",
-          "intelligence_score": null
-        },
-        {
-          "id": "particle-ai/particle-1:free",
-          "name": "particle-ai/particle-1:free",
           "intelligence_score": null
         },
         {
