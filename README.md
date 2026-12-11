@@ -208,8 +208,6 @@ Ubah src/README_template.md atau skrip generator-nya.
 **Model gratis:**
 
 
-- Gemma 4 31B Instruct
-
 - Kilo Auto Free (Router)
 
 - NVIDIA Nemotron 3 Nano Omni 30B A3B (Reasoning)
@@ -217,8 +215,6 @@ Ubah src/README_template.md atau skrip generator-nya.
 - NVIDIA Nemotron 3 Ultra 550B A55B
 
 - OpenRouter Free Models (Router)
-
-- liquid/lfm-3-1.7b:free
 
 - meta/muse-ember-1.1:free
 
