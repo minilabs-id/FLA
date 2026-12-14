@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:32:07.214521Z",
+  "generated_at": "2026-12-14T13:14:48.008544Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -96,8 +96,26 @@
           "intelligence_score": null
         },
         {
+          "id": "z-ai/glm-5.3:free",
+          "name": "z-ai/glm-5.3:free",
+          "limits": {
+            "requests/minute": 20,
+            "requests/day": 50
+          },
+          "intelligence_score": null
+        },
+        {
           "id": "~recursive/flint-latest:free",
           "name": "~recursive/flint-latest:free",
+          "limits": {
+            "requests/minute": 20,
+            "requests/day": 50
+          },
+          "intelligence_score": null
+        },
+        {
+          "id": "~z-ai/glm-latest:free",
+          "name": "~z-ai/glm-latest:free",
           "limits": {
             "requests/minute": 20,
             "requests/day": 50
@@ -189,6 +207,16 @@
         {
           "id": "stealth/glyph-cluster",
           "name": "stealth/glyph-cluster",
+          "intelligence_score": null
+        },
+        {
+          "id": "upstage/solar-mini-4-5-free",
+          "name": "upstage/solar-mini-4-5-free",
+          "intelligence_score": null
+        },
+        {
+          "id": "z-ai/glm-5.3:free",
+          "name": "z-ai/glm-5.3:free",
           "intelligence_score": null
         }
       ]
@@ -567,7 +595,7 @@
           "id": "allam-2-7b",
           "name": "Allam 2 7B",
           "limits": {
-            "requests/day": 7000,
+            "requests/day": 100,
             "tokens/minute": 6000
           },
           "intelligence_score": null
@@ -577,7 +605,7 @@
           "name": "Whisper Large v3",
           "limits": {
             "audio-seconds/minute": null,
-            "requests/day": 2000
+            "requests/day": 100
           },
           "intelligence_score": null
         },
@@ -586,7 +614,7 @@
           "name": "Whisper Large v3 Turbo",
           "limits": {
             "audio-seconds/minute": null,
-            "requests/day": 2000
+            "requests/day": 100
           },
           "intelligence_score": null
         },
@@ -618,7 +646,7 @@
           "id": "openai/gpt-oss-120b",
           "name": "openai/gpt-oss-120b",
           "limits": {
-            "requests/day": 1000,
+            "requests/day": 100,
             "tokens/minute": 8000
           },
           "intelligence_score": null
@@ -627,7 +655,7 @@
           "id": "openai/gpt-oss-20b",
           "name": "openai/gpt-oss-20b",
           "limits": {
-            "requests/day": 1000,
+            "requests/day": 100,
             "tokens/minute": 8000
           },
           "intelligence_score": null
@@ -636,7 +664,7 @@
           "id": "openai/gpt-oss-safeguard-20b",
           "name": "openai/gpt-oss-safeguard-20b",
           "limits": {
-            "requests/day": 1000,
+            "requests/day": 100,
             "tokens/minute": 2000
           },
           "intelligence_score": null
@@ -645,7 +673,7 @@
           "id": "qwen/qwen3.8-27b",
           "name": "qwen/qwen3.8-27b",
           "limits": {
-            "requests/day": 1000,
+            "requests/day": 100,
             "tokens/minute": 8000
           },
           "intelligence_score": null

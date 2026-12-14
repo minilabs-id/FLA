@@ -104,7 +104,11 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - [scaledown/toolcall:free](https://openrouter.ai/scaledown/toolcall:free)
 
+- [z-ai/glm-5.3:free](https://openrouter.ai/z-ai/glm-5.3:free)
+
 - [~recursive/flint-latest:free](https://openrouter.ai/~recursive/flint-latest:free)
+
+- [~z-ai/glm-latest:free](https://openrouter.ai/~z-ai/glm-latest:free)
 
 
 
@@ -230,6 +234,10 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - stealth/glyph-cluster
 
+- upstage/solar-mini-4-5-free
+
+- z-ai/glm-5.3:free
+
 
 
 ### [OpenCode Zen](https://opencode.ai/docs/zen/)
@@ -277,11 +285,11 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 <table><thead><tr><th>Model</th><th>Batas</th></tr></thead><tbody>
 
-<tr><td>Allam 2 7B</td><td>7.000 req/hari<br>6.000 token/menit</td></tr>
+<tr><td>Allam 2 7B</td><td>100 req/hari<br>6.000 token/menit</td></tr>
 
-<tr><td>Whisper Large v3</td><td>2.000 req/hari</td></tr>
+<tr><td>Whisper Large v3</td><td>100 req/hari</td></tr>
 
-<tr><td>Whisper Large v3 Turbo</td><td>2.000 req/hari</td></tr>
+<tr><td>Whisper Large v3 Turbo</td><td>100 req/hari</td></tr>
 
 <tr><td>canopylabs/orpheus-arabic-saudi</td><td>—</td></tr>
 
@@ -291,13 +299,13 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 <tr><td>meta-llama/llama-prompt-guard-2-86m</td><td>—</td></tr>
 
-<tr><td>openai/gpt-oss-120b</td><td>1.000 req/hari<br>8.000 token/menit</td></tr>
+<tr><td>openai/gpt-oss-120b</td><td>100 req/hari<br>8.000 token/menit</td></tr>
 
-<tr><td>openai/gpt-oss-20b</td><td>1.000 req/hari<br>8.000 token/menit</td></tr>
+<tr><td>openai/gpt-oss-20b</td><td>100 req/hari<br>8.000 token/menit</td></tr>
 
-<tr><td>openai/gpt-oss-safeguard-20b</td><td>1.000 req/hari<br>2.000 token/menit</td></tr>
+<tr><td>openai/gpt-oss-safeguard-20b</td><td>100 req/hari<br>2.000 token/menit</td></tr>
 
-<tr><td>qwen/qwen3.8-27b</td><td>1.000 req/hari<br>8.000 token/menit</td></tr>
+<tr><td>qwen/qwen3.8-27b</td><td>100 req/hari<br>8.000 token/menit</td></tr>
 
 </tbody></table>
 
