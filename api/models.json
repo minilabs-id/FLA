@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:00:03.099357Z",
+  "generated_at": "2026-12-16T11:25:29.320440Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -44,15 +44,6 @@
         {
           "id": "liquid/lfm-3-1.7b:free",
           "name": "liquid/lfm-3-1.7b:free",
-          "limits": {
-            "requests/minute": 20,
-            "requests/day": 50
-          },
-          "intelligence_score": null
-        },
-        {
-          "id": "meta/muse-ember-1.1:free",
-          "name": "meta/muse-ember-1.1:free",
           "limits": {
             "requests/minute": 20,
             "requests/day": 50
@@ -184,11 +175,6 @@
           "intelligence_score": null
         },
         {
-          "id": "meta/muse-ember-1.1:free",
-          "name": "meta/muse-ember-1.1:free",
-          "intelligence_score": null
-        },
-        {
           "id": "nvidia/nemotron-3.5-lightning:free",
           "name": "nvidia/nemotron-3.5-lightning:free",
           "intelligence_score": null
@@ -201,6 +187,11 @@
         {
           "id": "recursive/flint-v1.1:free",
           "name": "recursive/flint-v1.1:free",
+          "intelligence_score": null
+        },
+        {
+          "id": "scaledown/toolcall-fast:free",
+          "name": "scaledown/toolcall-fast:free",
           "intelligence_score": null
         },
         {
