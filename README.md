@@ -236,6 +236,10 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - z-ai/glm-5.3:free
 
+- ~recursive/flint-latest:free
+
+- ~z-ai/glm-latest:free
+
 
 
 ### [OpenCode Zen](https://opencode.ai/docs/zen/)

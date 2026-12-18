@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:13:00.012690Z",
+  "generated_at": "2026-12-18T04:40:15.594551Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -212,6 +212,16 @@
         {
           "id": "z-ai/glm-5.3:free",
           "name": "z-ai/glm-5.3:free",
+          "intelligence_score": null
+        },
+        {
+          "id": "~recursive/flint-latest:free",
+          "name": "~recursive/flint-latest:free",
+          "intelligence_score": null
+        },
+        {
+          "id": "~z-ai/glm-latest:free",
+          "name": "~z-ai/glm-latest:free",
           "intelligence_score": null
         }
       ]
