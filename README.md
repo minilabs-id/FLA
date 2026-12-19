@@ -98,6 +98,8 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - [nvidia/nemotron-3.5-super-vl:free](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free)
 
+- [prime-intellect/intellect-4:free](https://openrouter.ai/prime-intellect/intellect-4:free)
+
 - [recursive/flint-v1.1:free](https://openrouter.ai/recursive/flint-v1.1:free)
 
 - [scaledown/toolcall-fast:free](https://openrouter.ai/scaledown/toolcall-fast:free)
@@ -220,9 +222,13 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - OpenRouter Free Models (Router)
 
+- liquid/lfm-3-1.7b:free
+
 - nvidia/nemotron-3.5-lightning:free
 
 - nvidia/nemotron-3.5-super-vl:free
+
+- prime-intellect/intellect-4:free
 
 - recursive/flint-v1.1:free
 
@@ -234,11 +240,7 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - upstage/solar-mini-4-5-free
 
-- z-ai/glm-5.3:free
-
 - ~recursive/flint-latest:free
-
-- ~z-ai/glm-latest:free
 
 
 
@@ -515,7 +517,7 @@ _Daftar model tidak di-fetch (butuh kredensial Cloudflare)._
 
 - deepseek-v4-flash-0731
 
-- deepseek-v4.1-flash-1017
+- deepseek-v4.1-flash-1214
 
 - gemma-4-26b-a4b-it
 

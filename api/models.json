@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:40:15.594551Z",
+  "generated_at": "2026-12-19T04:31:47.690865Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -62,6 +62,15 @@
         {
           "id": "nvidia/nemotron-3.5-super-vl:free",
           "name": "nvidia/nemotron-3.5-super-vl:free",
+          "limits": {
+            "requests/minute": 20,
+            "requests/day": 50
+          },
+          "intelligence_score": null
+        },
+        {
+          "id": "prime-intellect/intellect-4:free",
+          "name": "prime-intellect/intellect-4:free",
           "limits": {
             "requests/minute": 20,
             "requests/day": 50
@@ -175,6 +184,11 @@
           "intelligence_score": null
         },
         {
+          "id": "liquid/lfm-3-1.7b:free",
+          "name": "liquid/lfm-3-1.7b:free",
+          "intelligence_score": null
+        },
+        {
           "id": "nvidia/nemotron-3.5-lightning:free",
           "name": "nvidia/nemotron-3.5-lightning:free",
           "intelligence_score": null
@@ -182,6 +196,11 @@
         {
           "id": "nvidia/nemotron-3.5-super-vl:free",
           "name": "nvidia/nemotron-3.5-super-vl:free",
+          "intelligence_score": null
+        },
+        {
+          "id": "prime-intellect/intellect-4:free",
+          "name": "prime-intellect/intellect-4:free",
           "intelligence_score": null
         },
         {
@@ -210,18 +229,8 @@
           "intelligence_score": null
         },
         {
-          "id": "z-ai/glm-5.3:free",
-          "name": "z-ai/glm-5.3:free",
-          "intelligence_score": null
-        },
-        {
           "id": "~recursive/flint-latest:free",
           "name": "~recursive/flint-latest:free",
-          "intelligence_score": null
-        },
-        {
-          "id": "~z-ai/glm-latest:free",
-          "name": "~z-ai/glm-latest:free",
           "intelligence_score": null
         }
       ]
@@ -256,8 +265,8 @@
           "intelligence_score": null
         },
         {
-          "id": "deepseek-v4.1-flash-1017",
-          "name": "deepseek-v4.1-flash-1017",
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "deepseek-v4.1-flash-1214",
           "intelligence_score": null
         },
         {
