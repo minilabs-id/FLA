@@ -232,6 +232,8 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - recursive/flint-v1.1:free
 
+- reflection/beam-contributor
+
 - scaledown/toolcall-fast:free
 
 - scaledown/toolcall:free
