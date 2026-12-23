@@ -98,11 +98,11 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - [nvidia/nemotron-3.5-super-vl:free](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free)
 
+- [particle-ai/particle-1:free](https://openrouter.ai/particle-ai/particle-1:free)
+
 - [prime-intellect/intellect-4:free](https://openrouter.ai/prime-intellect/intellect-4:free)
 
 - [recursive/flint-v1.1:free](https://openrouter.ai/recursive/flint-v1.1:free)
-
-- [scaledown/toolcall-fast:free](https://openrouter.ai/scaledown/toolcall-fast:free)
 
 - [scaledown/toolcall:free](https://openrouter.ai/scaledown/toolcall:free)
 
@@ -228,13 +228,13 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - nvidia/nemotron-3.5-super-vl:free
 
+- particle-ai/particle-1:free
+
 - prime-intellect/intellect-4:free
 
 - recursive/flint-v1.1:free
 
 - reflection/beam-contributor
-
-- scaledown/toolcall-fast:free
 
 - scaledown/toolcall:free
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:01:29.649710Z",
+  "generated_at": "2026-12-23T05:25:36.389486Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -69,6 +69,15 @@
           "intelligence_score": null
         },
         {
+          "id": "particle-ai/particle-1:free",
+          "name": "particle-ai/particle-1:free",
+          "limits": {
+            "requests/minute": 20,
+            "requests/day": 50
+          },
+          "intelligence_score": null
+        },
+        {
           "id": "prime-intellect/intellect-4:free",
           "name": "prime-intellect/intellect-4:free",
           "limits": {
@@ -80,15 +89,6 @@
         {
           "id": "recursive/flint-v1.1:free",
           "name": "recursive/flint-v1.1:free",
-          "limits": {
-            "requests/minute": 20,
-            "requests/day": 50
-          },
-          "intelligence_score": null
-        },
-        {
-          "id": "scaledown/toolcall-fast:free",
-          "name": "scaledown/toolcall-fast:free",
           "limits": {
             "requests/minute": 20,
             "requests/day": 50
@@ -199,6 +199,11 @@
           "intelligence_score": null
         },
         {
+          "id": "particle-ai/particle-1:free",
+          "name": "particle-ai/particle-1:free",
+          "intelligence_score": null
+        },
+        {
           "id": "prime-intellect/intellect-4:free",
           "name": "prime-intellect/intellect-4:free",
           "intelligence_score": null
@@ -211,11 +216,6 @@
         {
           "id": "reflection/beam-contributor",
           "name": "reflection/beam-contributor",
-          "intelligence_score": null
-        },
-        {
-          "id": "scaledown/toolcall-fast:free",
-          "name": "scaledown/toolcall-fast:free",
           "intelligence_score": null
         },
         {
