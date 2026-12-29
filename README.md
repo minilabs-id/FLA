@@ -218,8 +218,6 @@ Ubah src/README_template.md atau skrip generator-nya.
 
 - NVIDIA Nemotron 3 Nano Omni 30B A3B (Reasoning)
 
-- NVIDIA Nemotron 3 Ultra 550B A55B
-
 - OpenRouter Free Models (Router)
 
 - liquid/lfm-3-1.7b:free
