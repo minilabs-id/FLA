@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:58:28.089592Z",
+  "generated_at": "2027-01-02T05:28:46.525812Z",
   "providers": {
     "openrouter": {
       "tier": "free",
@@ -171,6 +171,11 @@
         {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
           "name": "NVIDIA Nemotron 3 Nano Omni 30B A3B (Reasoning)",
+          "intelligence_score": null
+        },
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "name": "NVIDIA Nemotron 3 Ultra 550B A55B",
           "intelligence_score": null
         },
         {
